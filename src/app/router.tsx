@@ -47,7 +47,7 @@ function ProtectedRoute({ roles }: { roles?: UserRole[] }) {
 
 export function AppRouter() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <ScrollToTop />
       <Suspense fallback={<PageLoader />}>
         <Routes>

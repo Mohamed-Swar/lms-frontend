@@ -29,7 +29,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { CourseCard } from "@/components/common/course-card";
 import { SectionHeader } from "@/components/common/section-header";
 import { categories, courses, testimonials } from "@/data/mock";
-import { fadeUp, fadeScale, slideLeft, slideRight, staggerContainer, staggerFast } from "@/animations/variants";
+import { fadeUp, fadeScale, slideRight, staggerContainer, staggerFast } from "@/animations/variants";
 import { formatNumber } from "@/utils/format";
 
 /* ─── Animated counter ─── */
@@ -283,7 +283,7 @@ function LandingPage() {
             />
           </motion.div>
           <motion.div variants={staggerFast} className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {categories.map((category, i) => {
+            {categories.map((category) => {
               const Icon = categoryIcons[category.name] ?? Layers3;
               return (
                 <motion.div key={category.name} variants={fadeScale}>
@@ -394,7 +394,7 @@ function LandingPage() {
           <SectionHeader eyebrow="Testimonials" title="Designed for teams that care about finish" />
         </motion.div>
         <motion.div variants={staggerFast} className="mt-10 grid gap-5 md:grid-cols-3">
-          {testimonials.map((testimonial, i) => (
+          {testimonials.map((testimonial) => (
             <motion.div key={testimonial.name} variants={fadeScale}>
               <Card className="group relative overflow-hidden transition-all duration-300 hover:-translate-y-1.5 hover:border-primary/30 hover:shadow-xl hover:shadow-primary/10">
                 <CardContent className="p-6">
